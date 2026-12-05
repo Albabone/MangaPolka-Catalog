@@ -1,6 +1,101 @@
 [
-  {"id":"tokyo-ghoul","title":"Токийский гуль","names":["Tokyo Ghoul","Toukyou Kushu","東京喰種トーキョーグール"],"year":2011,"format":"манга"},
-  {"id":"tokyo-ghoul-re","title":"Токийский гуль:re","names":["Tokyo Ghoul:re","Токийский гуль: Перерождение","東京喰種トーキョーグール:re"],"year":2014,"format":"манга"},
-  {"id":"chainsaw-man","title":"Человек-бензопила","names":["Chainsaw Man","チェンソーマン"],"year":2018,"format":"манга"},
-  {"id":"fairy-tail","title":"Хвост Феи","names":["Fairy Tail","Фейри Тейл","フェアリーテイル"],"year":2006,"format":"манга"}
+  {
+    "id": "tokyo-ghoul",
+    "title": "Токийский гуль",
+    "names": [
+      "Tokyo Ghoul",
+      "Toukyou Kushu",
+      "東京喰種トーキョーグール"
+    ],
+    "year": 2011,
+    "format": "манга"
+  },
+  {
+    "id": "tokyo-ghoul-re",
+    "title": "Токийский гуль:re",
+    "names": [
+      "Tokyo Ghoul:re",
+      "Токийский гуль: Перерождение",
+      "東京喰種トーキョーグール:re"
+    ],
+    "year": 2014,
+    "format": "манга"
+  },
+  {
+    "id": "chainsaw-man",
+    "title": "Человек-бензопила",
+    "names": [
+      "Chainsaw Man",
+      "チェンソーマン"
+    ],
+    "year": 2018,
+    "format": "манга"
+  },
+  {
+    "id": "fairy-tail",
+    "title": "Хвост Феи",
+    "names": [
+      "Fairy Tail",
+      "Фейри Тейл",
+      "フェアリーテイル"
+    ],
+    "year": 2006,
+    "format": "манга"
+  },
+  {
+    "id": "vagabond",
+    "title": "Вагабонд",
+    "names": [
+      "Vagabond",
+      "Бродяга",
+      "バガボンド"
+    ],
+    "year": 1998,
+    "format": "манга"
+  },
+  {
+    "id": "solo-leveling",
+    "title": "Поднятие уровня в одиночку",
+    "names": [
+      "Solo Leveling",
+      "Только я возьму новый уровень",
+      "나 혼자만 레벨업",
+      "俺だけレベルアップな件"
+    ],
+    "year": 2018,
+    "format": "манхва"
+  },
+  {
+    "id": "dandadan",
+    "title": "Дандадан",
+    "names": [
+      "Dandadan",
+      "ダンダダン"
+    ],
+    "year": 2021,
+    "format": "манга"
+  },
+  {
+    "id": "spy-x-family",
+    "title": "Семья шпиона",
+    "names": [
+      "Spy × Family",
+      "Spy x Family",
+      "SPY×FAMILY",
+      "スパイファミリー"
+    ],
+    "year": 2019,
+    "format": "манга"
+  },
+  {
+    "id": "attack-on-titan",
+    "title": "Атака титанов",
+    "names": [
+      "Attack on Titan",
+      "Shingeki no Kyojin",
+      "進撃の巨人"
+    ],
+    "year": 2009,
+    "format": "манга"
+  }
 ]
