@@ -1,0 +1,22 @@
+[
+  {
+    "manga": "chainsaw-man",
+    "source": "mangadex",
+    "remoteId": "a77742b1-befd-49a4-bff5-1ad4e6b0ef7b",
+    "url": "https://mangadex.org/title/a77742b1-befd-49a4-bff5-1ad4e6b0ef7b",
+    "language": "ru",
+    "chapterCount": 114,
+    "sampleChapter": "a2e1a8af-f95d-4a4e-98ba-6463412ffb10",
+    "checkedAt": "2026-12-05T18:28:20+00:00"
+  },
+  {
+    "manga": "tokyo-ghoul-re",
+    "source": "mangadex",
+    "remoteId": "59f47645-66a9-443e-8228-788313c3ae3c",
+    "url": "https://mangadex.org/title/59f47645-66a9-443e-8228-788313c3ae3c",
+    "language": "ru",
+    "chapterCount": 238,
+    "sampleChapter": "d5c86f7d-c021-43ca-8f10-d506381aca6a",
+    "checkedAt": "2026-12-05T18:27:55+00:00"
+  }
+]

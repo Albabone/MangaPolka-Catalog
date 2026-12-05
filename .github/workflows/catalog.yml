@@ -1,0 +1,58 @@
+name: Verify catalog
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '41 3 * * *'
+  workflow_dispatch:
+    inputs:
+      deep:
+        description: Check more Russian chapter samples per candidate
+        type: boolean
+        default: true
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python tools/catalog.py validate
+  audit:
+    if: (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main'
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    concurrency:
+      group: publish-catalog-main
+      cancel-in-progress: false
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==12.1.1
+      - name: Verify current sources and approved candidates
+        env:
+          DEEP: ${{ inputs.deep }}
+        run: |
+          args=()
+          [[ "$DEEP" != true ]] || args+=(--deep)
+          python tools/catalog.py audit "${args[@]}"
+          python tools/catalog.py validate
+      - name: Atomically publish the snapshot
+        run: |
+          git add alternatives.json blocked.json version.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Verify and publish catalog snapshot"
+          git push origin HEAD:main

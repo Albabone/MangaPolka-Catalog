@@ -1,0 +1,14 @@
+[
+  {"id":"mangadex","name":"MangaDex","probe":"https://api.mangadex.org/ping","kind":"api"},
+  {"id":"mangalib","name":"MangaLib","probe":"https://api.cdnlibs.org/api/manga?site_id%5B%5D=1&q=naruto","kind":"api"},
+  {"id":"remanga","name":"ReManga","probe":"https://api.remanga.org/api/v2/search/?query=naruto&count=1&field=titles","kind":"api"},
+  {"id":"readmanga","name":"ReadManga","probe":"https://readmanga.live/","kind":"web"},
+  {"id":"desu","name":"Desu","probe":"https://desu.uno/","kind":"web"},
+  {"id":"mangolite","name":"Mango Lite","probe":"https://mangolite.org/","kind":"web"},
+  {"id":"acomics","name":"Авторский Комикс","probe":"https://acomics.ru/","kind":"web"},
+  {"id":"mangatl","name":"MangaTL","probe":"https://mangatl.app/","kind":"web"},
+  {"id":"mangashi","name":"Manga-Shi","probe":"https://manga-shi.org/","kind":"web"},
+  {"id":"mangahub","name":"MangaHub","probe":"https://mangahub.cc/","kind":"web"},
+  {"id":"inkstory","name":"InkStory","probe":"https://inkstory.net/","kind":"web"},
+  {"id":"kindlemanga","name":"KindleManga","probe":"https://www.kindlemanga.ru/","kind":"volumes"}
+]
