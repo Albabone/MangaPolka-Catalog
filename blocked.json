@@ -1,22 +1,22 @@
 [
   {
     "source": "mangalib",
-    "checkedAt": "2026-12-05T18:26:08+00:00",
+    "checkedAt": "2026-12-05T19:58:11+00:00",
+    "reason": "Проверка из CI: HTTP 403"
+  },
+  {
+    "source": "remanga",
+    "checkedAt": "2026-12-05T19:58:11+00:00",
     "reason": "Проверка из CI: HTTP 403"
   },
   {
     "source": "readmanga",
-    "checkedAt": "2026-12-05T18:26:09+00:00",
+    "checkedAt": "2026-12-05T19:58:12+00:00",
     "reason": "Проверка из CI: HTTP 404"
   },
   {
-    "source": "desu",
-    "checkedAt": "2026-12-05T18:26:10+00:00",
-    "reason": "Проверка из CI: HTTP 403"
-  },
-  {
     "source": "inkstory",
-    "checkedAt": "2026-12-05T18:26:20+00:00",
+    "checkedAt": "2026-12-05T19:58:14+00:00",
     "reason": "Проверка из CI: HTTP 403"
   }
 ]
