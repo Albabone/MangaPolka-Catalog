@@ -8,7 +8,58 @@
       "東京喰種トーキョーグール"
     ],
     "year": 2011,
-    "format": "манга"
+    "format": "манга",
+    "mangaDexId": "6a1d1cb1-ecd5-40d9-89ff-9d88e40b136b",
+    "authors": [
+      "Ishida Sui"
+    ],
+    "tags": [
+      "Thriller",
+      "Monsters",
+      "Action",
+      "Psychological",
+      "Gore",
+      "Horror",
+      "Fantasy",
+      "Supernatural",
+      "Tragedy"
+    ],
+    "contentRating": "safe",
+    "demographic": "seinen",
+    "related": [
+      {
+        "work": "tokyo-ghoul-re",
+        "kind": "sequel",
+        "source": "https://shikimori.io/api/mangas/33327/related"
+      }
+    ],
+    "similar": [
+      {
+        "work": "chainsaw-man",
+        "kind": "similar",
+        "source": "https://shikimori.io/api/mangas/33327/similar"
+      },
+      {
+        "work": "attack-on-titan",
+        "kind": "similar",
+        "source": "https://shikimori.io/api/mangas/33327/similar"
+      },
+      {
+        "work": "berserk",
+        "kind": "similar",
+        "source": "https://shikimori.io/api/mangas/33327/similar"
+      },
+      {
+        "work": "vagabond",
+        "kind": "similar",
+        "source": "https://shikimori.io/api/mangas/33327/similar"
+      },
+      {
+        "work": "solo-leveling",
+        "kind": "similar",
+        "source": "https://shikimori.io/api/mangas/33327/similar"
+      }
+    ]
   },
   {
     "id": "tokyo-ghoul-re",
@@ -16,20 +67,57 @@
     "names": [
       "Tokyo Ghoul:re",
       "Токийский гуль: Перерождение",
-      "東京喰種トーキョーグール:re"
+      "東京喰種トーキョーグール:re",
+      "Tokyo Kuishuu:re",
+      "東京喰種: re",
+      "도쿄구울:re",
+      "Tokyo Ghoul: re"
     ],
     "year": 2014,
-    "format": "манга"
+    "format": "манга",
+    "contentRating": "safe",
+    "authors": [
+      "Ishida Sui"
+    ],
+    "tags": [
+      "Action",
+      "Psychological",
+      "Gore",
+      "Horror",
+      "Supernatural",
+      "Tragedy"
+    ],
+    "demographic": "seinen",
+    "mangaDexId": "59f47645-66a9-443e-8228-788313c3ae3c"
   },
   {
     "id": "chainsaw-man",
     "title": "Человек-бензопила",
     "names": [
       "Chainsaw Man",
-      "チェンソーマン"
+      "チェンソーマン",
+      "电锯人",
+      "鏈鋸人",
+      "電鋸人"
     ],
     "year": 2018,
-    "format": "манга"
+    "format": "манга",
+    "contentRating": "suggestive",
+    "authors": [
+      "Fujimoto Tatsuki"
+    ],
+    "tags": [
+      "Award Winning",
+      "Monsters",
+      "Action",
+      "Demons",
+      "Comedy",
+      "Gore",
+      "Horror",
+      "Supernatural"
+    ],
+    "demographic": "shounen",
+    "mangaDexId": "a77742b1-befd-49a4-bff5-1ad4e6b0ef7b"
   },
   {
     "id": "fairy-tail",
@@ -40,7 +128,23 @@
       "フェアリーテイル"
     ],
     "year": 2006,
-    "format": "манга"
+    "format": "манга",
+    "mangaDexId": "227e3f72-863f-46f9-bafe-c43104ca29ee",
+    "authors": [
+      "Mashima Hiro"
+    ],
+    "tags": [
+      "Award Winning",
+      "Action",
+      "Romance",
+      "Comedy",
+      "Adventure",
+      "Magic",
+      "Fantasy",
+      "Supernatural"
+    ],
+    "contentRating": "suggestive",
+    "demographic": "shounen"
   },
   {
     "id": "vagabond",
@@ -63,7 +167,29 @@
       "俺だけレベルアップな件"
     ],
     "year": 2018,
-    "format": "манхва"
+    "format": "манхва",
+    "mangaDexId": "32d76d19-8a05-4db0-9fc2-e0b0648fe9d0",
+    "authors": [
+      "h-goon (현군)",
+      "Chugong (추공)",
+      "Gi So-Ryeong (기소령)"
+    ],
+    "tags": [
+      "Award Winning",
+      "Monsters",
+      "Action",
+      "Long Strip",
+      "Adventure",
+      "Magic",
+      "Drama",
+      "Fantasy",
+      "Web Comic",
+      "Supernatural",
+      "Adaptation",
+      "Full Color"
+    ],
+    "contentRating": "safe",
+    "demographic": null
   },
   {
     "id": "dandadan",
@@ -97,5 +223,108 @@
     ],
     "year": 2009,
     "format": "манга"
+  },
+  {
+    "id": "berserk",
+    "title": "Берсерк",
+    "names": [
+      "Berserk",
+      "ベルセルク",
+      "베르세르크",
+      "烙印勇士",
+      "劍風傳奇"
+    ],
+    "format": "манга",
+    "year": 1989,
+    "contentRating": "erotica",
+    "authors": [
+      "Miura Kentarou",
+      "Mori Kouji"
+    ],
+    "tags": [
+      "Award Winning",
+      "Monsters",
+      "Action",
+      "Demons",
+      "Psychological",
+      "Survival",
+      "Adventure",
+      "Sexual Violence",
+      "Magic",
+      "Military",
+      "Philosophical",
+      "Gore",
+      "Drama",
+      "Horror",
+      "Fantasy",
+      "Tragedy"
+    ],
+    "demographic": "seinen",
+    "mangaDexId": "801513ba-a712-498c-8f57-cae55b38cc92"
+  },
+  {
+    "id": "one-punch-man",
+    "title": "Ванпанчмен",
+    "names": [
+      "One Punch-Man",
+      "ワンパンマン",
+      "Wanpanman",
+      "One-Punch Man",
+      "One Punch Man",
+      "OPM",
+      "一拳超人",
+      "원펀맨",
+      "一击男"
+    ],
+    "format": "манга",
+    "year": 2012,
+    "contentRating": "suggestive",
+    "authors": [
+      "ONE"
+    ],
+    "tags": [
+      "Award Winning",
+      "Sci-Fi",
+      "Monsters",
+      "Action",
+      "Comedy",
+      "Superhero",
+      "Martial Arts",
+      "Gore",
+      "Supernatural"
+    ],
+    "demographic": "seinen",
+    "mangaDexId": "d8a959f7-648e-4c8d-8f23-f1f3f8e129f3"
+  },
+  {
+    "id": "fullmetal-alchemist",
+    "title": "Стальной алхимик",
+    "names": [
+      "Fullmetal Alchemist",
+      "鋼の錬金術師",
+      "钢之炼金术师",
+      "강철의 연금술사"
+    ],
+    "format": "манга",
+    "year": 2001,
+    "contentRating": "suggestive",
+    "authors": [
+      "Arakawa Hiromu"
+    ],
+    "tags": [
+      "Award Winning",
+      "Sci-Fi",
+      "Action",
+      "Comedy",
+      "Adventure",
+      "Military",
+      "Gore",
+      "Drama",
+      "Fantasy",
+      "Police",
+      "Tragedy"
+    ],
+    "demographic": "shounen",
+    "mangaDexId": "dd8a907a-3850-4f95-ba03-ba201a8399e3"
   }
 ]

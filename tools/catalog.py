@@ -79,6 +79,8 @@ def keymap(rows, key, pattern):
 
 
 def validated():
+    tags=keymap(load("tags.json"), "id", ID)
+    require(len(tags)<=600 and all(text(t.get("name"),80) and t.get("category") in ("genre","theme","audience","format","warning") and isinstance(t.get("aliases"),list) and len(t["aliases"])<=24 and all(text(a,80) for a in t["aliases"]) for t in tags.values()),"Invalid taxonomy")
     documents = [load(name) for name in FILES]
     for name, entries, limit in zip(FILES, documents, (32, 1500, 1500, 32)):
         require((ROOT / name).stat().st_size <= 350000 and isinstance(entries, list) and len(entries) <= limit, name)
@@ -92,6 +94,15 @@ def validated():
         require(text(row.get("title"), 250) and re.search("[А-Яа-яЁё]", row["title"]), "Russian title required")
         require(isinstance(row.get("names"), list) and len(row["names"]) <= 24
                 and all(text(name, 250) for name in row["names"]), "Invalid aliases")
+        for field in ("tags","authors"):
+            values = row.get(field, [])
+            require(isinstance(values, list) and len(values) <= 100 and all(text(v, 200) for v in values), "Invalid metadata")
+        for field in ("related","similar"):
+            edges = row.get(field, [])
+            require(isinstance(edges, list) and len(edges) <= 100, "Invalid relation list")
+            for edge in edges:
+                require(isinstance(edge, dict) and edge.get("work") in manga and edge["work"] != row["id"]
+                        and text(edge.get("kind"), 40), "Invalid work relation")
         if "year" in row:
             require(type(row["year"]) is int and 1800 <= row["year"] <= 2200, "Invalid release year")
         if "format" in row:
@@ -119,7 +130,7 @@ def validated():
 
 
 def hashes():
-    return {name: sha256((ROOT / name).read_bytes()).hexdigest() for name in FILES}
+    return {name: sha256((ROOT / name).read_bytes()).hexdigest() for name in (*FILES,"tags.json")}
 
 
 def verify_version():

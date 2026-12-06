@@ -1,0 +1,448 @@
+[
+  {
+    "id": "action",
+    "category": "genre",
+    "name": "Экшен",
+    "aliases": [
+      "Action",
+      "Боевик"
+    ]
+  },
+  {
+    "id": "adventure",
+    "category": "genre",
+    "name": "Приключения",
+    "aliases": [
+      "Adventure",
+      "Приключение"
+    ]
+  },
+  {
+    "id": "romance",
+    "category": "genre",
+    "name": "Романтика",
+    "aliases": [
+      "Romance"
+    ]
+  },
+  {
+    "id": "drama",
+    "category": "genre",
+    "name": "Драма",
+    "aliases": [
+      "Drama"
+    ]
+  },
+  {
+    "id": "comedy",
+    "category": "genre",
+    "name": "Комедия",
+    "aliases": [
+      "Comedy"
+    ]
+  },
+  {
+    "id": "fantasy",
+    "category": "genre",
+    "name": "Фэнтези",
+    "aliases": [
+      "Fantasy"
+    ]
+  },
+  {
+    "id": "sci-fi",
+    "category": "genre",
+    "name": "Фантастика",
+    "aliases": [
+      "Sci-Fi",
+      "Science Fiction"
+    ]
+  },
+  {
+    "id": "psychological",
+    "category": "genre",
+    "name": "Психология",
+    "aliases": [
+      "Psychological",
+      "Психологическое"
+    ]
+  },
+  {
+    "id": "horror",
+    "category": "genre",
+    "name": "Ужасы",
+    "aliases": [
+      "Horror"
+    ]
+  },
+  {
+    "id": "thriller",
+    "category": "genre",
+    "name": "Триллер",
+    "aliases": [
+      "Thriller"
+    ]
+  },
+  {
+    "id": "detective",
+    "category": "genre",
+    "name": "Детектив",
+    "aliases": [
+      "Detective"
+    ]
+  },
+  {
+    "id": "mystery",
+    "category": "genre",
+    "name": "Мистика",
+    "aliases": [
+      "Mystery",
+      "Мистическое"
+    ]
+  },
+  {
+    "id": "slice-of-life",
+    "category": "genre",
+    "name": "Повседневность",
+    "aliases": [
+      "Slice of Life"
+    ]
+  },
+  {
+    "id": "historical",
+    "category": "genre",
+    "name": "Историческое",
+    "aliases": [
+      "Historical",
+      "История"
+    ]
+  },
+  {
+    "id": "sports",
+    "category": "genre",
+    "name": "Спорт",
+    "aliases": [
+      "Sports"
+    ]
+  },
+  {
+    "id": "tragedy",
+    "category": "genre",
+    "name": "Трагедия",
+    "aliases": [
+      "Tragedy"
+    ]
+  },
+  {
+    "id": "isekai",
+    "category": "theme",
+    "name": "Исекай",
+    "aliases": [
+      "Isekai",
+      "Попаданцы"
+    ]
+  },
+  {
+    "id": "regression",
+    "category": "theme",
+    "name": "Регрессия",
+    "aliases": [
+      "Regression"
+    ]
+  },
+  {
+    "id": "reincarnation",
+    "category": "theme",
+    "name": "Реинкарнация",
+    "aliases": [
+      "Reincarnation",
+      "Перерождение"
+    ]
+  },
+  {
+    "id": "system",
+    "category": "theme",
+    "name": "Система",
+    "aliases": [
+      "System"
+    ]
+  },
+  {
+    "id": "leveling",
+    "category": "theme",
+    "name": "Прокачка",
+    "aliases": [
+      "Leveling"
+    ]
+  },
+  {
+    "id": "overpowered-protagonist",
+    "category": "theme",
+    "name": "Сильный главный герой",
+    "aliases": [
+      "Overpowered protagonist",
+      "Имба ГГ"
+    ]
+  },
+  {
+    "id": "antihero",
+    "category": "theme",
+    "name": "Антигерой",
+    "aliases": [
+      "Antihero",
+      "Anti-Hero"
+    ]
+  },
+  {
+    "id": "magic",
+    "category": "theme",
+    "name": "Магия",
+    "aliases": [
+      "Magic"
+    ]
+  },
+  {
+    "id": "dungeons",
+    "category": "theme",
+    "name": "Подземелья",
+    "aliases": [
+      "Dungeons"
+    ]
+  },
+  {
+    "id": "survival",
+    "category": "theme",
+    "name": "Выживание",
+    "aliases": [
+      "Survival"
+    ]
+  },
+  {
+    "id": "apocalypse",
+    "category": "theme",
+    "name": "Апокалипсис",
+    "aliases": [
+      "Apocalypse"
+    ]
+  },
+  {
+    "id": "revenge",
+    "category": "theme",
+    "name": "Месть",
+    "aliases": [
+      "Revenge"
+    ]
+  },
+  {
+    "id": "martial-arts",
+    "category": "theme",
+    "name": "Боевые искусства",
+    "aliases": [
+      "Martial Arts"
+    ]
+  },
+  {
+    "id": "cultivation",
+    "category": "theme",
+    "name": "Культивация",
+    "aliases": [
+      "Cultivation"
+    ]
+  },
+  {
+    "id": "time-travel",
+    "category": "theme",
+    "name": "Путешествия во времени",
+    "aliases": [
+      "Time Travel"
+    ]
+  },
+  {
+    "id": "video-games",
+    "category": "theme",
+    "name": "Видеоигры",
+    "aliases": [
+      "Video Games"
+    ]
+  },
+  {
+    "id": "cyberpunk",
+    "category": "theme",
+    "name": "Киберпанк",
+    "aliases": [
+      "Cyberpunk"
+    ]
+  },
+  {
+    "id": "steampunk",
+    "category": "theme",
+    "name": "Стимпанк",
+    "aliases": [
+      "Steampunk"
+    ]
+  },
+  {
+    "id": "friendship",
+    "category": "theme",
+    "name": "Дружба",
+    "aliases": [
+      "Friendship"
+    ]
+  },
+  {
+    "id": "politics",
+    "category": "theme",
+    "name": "Политика",
+    "aliases": [
+      "Politics"
+    ]
+  },
+  {
+    "id": "mafia",
+    "category": "theme",
+    "name": "Мафия",
+    "aliases": [
+      "Mafia"
+    ]
+  },
+  {
+    "id": "aristocracy",
+    "category": "theme",
+    "name": "Аристократия",
+    "aliases": [
+      "Aristocracy"
+    ]
+  },
+  {
+    "id": "war",
+    "category": "theme",
+    "name": "Война",
+    "aliases": [
+      "War"
+    ]
+  },
+  {
+    "id": "magic-academy",
+    "category": "theme",
+    "name": "Магическая академия",
+    "aliases": [
+      "Magic Academy"
+    ]
+  },
+  {
+    "id": "shounen",
+    "category": "audience",
+    "name": "Сёнэн",
+    "aliases": [
+      "Shounen",
+      "Shonen"
+    ]
+  },
+  {
+    "id": "seinen",
+    "category": "audience",
+    "name": "Сэйнэн",
+    "aliases": [
+      "Seinen",
+      "Сейнен"
+    ]
+  },
+  {
+    "id": "shoujo",
+    "category": "audience",
+    "name": "Сёдзё",
+    "aliases": [
+      "Shoujo",
+      "Shojo"
+    ]
+  },
+  {
+    "id": "josei",
+    "category": "audience",
+    "name": "Дзёсэй",
+    "aliases": [
+      "Josei"
+    ]
+  },
+  {
+    "id": "manga",
+    "category": "format",
+    "name": "Манга",
+    "aliases": [
+      "Manga"
+    ]
+  },
+  {
+    "id": "manhwa",
+    "category": "format",
+    "name": "Манхва",
+    "aliases": [
+      "Manhwa"
+    ]
+  },
+  {
+    "id": "manhua",
+    "category": "format",
+    "name": "Маньхуа",
+    "aliases": [
+      "Manhua"
+    ]
+  },
+  {
+    "id": "webtoon",
+    "category": "format",
+    "name": "Вебтун",
+    "aliases": [
+      "Webtoon"
+    ]
+  },
+  {
+    "id": "full-color",
+    "category": "format",
+    "name": "Цветное произведение",
+    "aliases": [
+      "Full Color",
+      "В цвете"
+    ]
+  },
+  {
+    "id": "black-and-white",
+    "category": "format",
+    "name": "Чёрно-белое произведение",
+    "aliases": [
+      "Black and White"
+    ]
+  },
+  {
+    "id": "hentai",
+    "category": "warning",
+    "name": "Хентай",
+    "aliases": [
+      "Hentai"
+    ]
+  },
+  {
+    "id": "erotica",
+    "category": "warning",
+    "name": "Эротика",
+    "aliases": [
+      "Erotica"
+    ]
+  },
+  {
+    "id": "gore",
+    "category": "warning",
+    "name": "Насилие",
+    "aliases": [
+      "Gore"
+    ]
+  },
+  {
+    "id": "sexual-violence",
+    "category": "warning",
+    "name": "Сексуальное насилие",
+    "aliases": [
+      "Sexual Violence"
+    ]
+  }
+]

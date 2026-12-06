@@ -7,7 +7,27 @@
     "language": "ru",
     "chapterCount": 114,
     "sampleChapter": "a2e1a8af-f95d-4a4e-98ba-6463412ffb10",
-    "checkedAt": "2026-12-06T12:37:44+00:00"
+    "checkedAt": "2026-12-06T21:55:17+00:00"
+  },
+  {
+    "manga": "fullmetal-alchemist",
+    "source": "mangadex",
+    "remoteId": "dd8a907a-3850-4f95-ba03-ba201a8399e3",
+    "url": "https://mangadex.org/title/dd8a907a-3850-4f95-ba03-ba201a8399e3",
+    "language": "ru",
+    "chapterCount": 119,
+    "sampleChapter": "d8267ecb-7b11-4113-8393-6d69db906c0c",
+    "checkedAt": "2026-12-06T21:55:00+00:00"
+  },
+  {
+    "manga": "one-punch-man",
+    "source": "mangadex",
+    "remoteId": "d8a959f7-648e-4c8d-8f23-f1f3f8e129f3",
+    "url": "https://mangadex.org/title/d8a959f7-648e-4c8d-8f23-f1f3f8e129f3",
+    "language": "ru",
+    "chapterCount": 262,
+    "sampleChapter": "4f9b53b2-ff89-4e69-98ec-f58622310714",
+    "checkedAt": "2026-12-06T21:54:43+00:00"
   },
   {
     "manga": "tokyo-ghoul-re",
@@ -17,6 +37,6 @@
     "language": "ru",
     "chapterCount": 238,
     "sampleChapter": "d5c86f7d-c021-43ca-8f10-d506381aca6a",
-    "checkedAt": "2026-12-06T12:37:41+00:00"
+    "checkedAt": "2026-12-06T21:54:22+00:00"
   }
 ]

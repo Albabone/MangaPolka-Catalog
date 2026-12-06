@@ -1,3 +1,42 @@
 [
-  {"manga":"tokyo-ghoul-re","source":"mangadex","remoteId":"59f47645-66a9-443e-8228-788313c3ae3c"}
+  {
+    "manga": "tokyo-ghoul-re",
+    "source": "mangadex",
+    "remoteId": "59f47645-66a9-443e-8228-788313c3ae3c"
+  },
+  {
+    "manga": "berserk",
+    "source": "mangadex",
+    "remoteId": "801513ba-a712-498c-8f57-cae55b38cc92"
+  },
+  {
+    "manga": "one-punch-man",
+    "source": "mangadex",
+    "remoteId": "d8a959f7-648e-4c8d-8f23-f1f3f8e129f3"
+  },
+  {
+    "manga": "fullmetal-alchemist",
+    "source": "mangadex",
+    "remoteId": "dd8a907a-3850-4f95-ba03-ba201a8399e3"
+  },
+  {
+    "manga": "chainsaw-man",
+    "source": "mangadex",
+    "remoteId": "a77742b1-befd-49a4-bff5-1ad4e6b0ef7b"
+  },
+  {
+    "manga": "tokyo-ghoul",
+    "source": "mangadex",
+    "remoteId": "6a1d1cb1-ecd5-40d9-89ff-9d88e40b136b"
+  },
+  {
+    "manga": "fairy-tail",
+    "source": "mangadex",
+    "remoteId": "227e3f72-863f-46f9-bafe-c43104ca29ee"
+  },
+  {
+    "manga": "solo-leveling",
+    "source": "mangadex",
+    "remoteId": "32d76d19-8a05-4db0-9fc2-e0b0648fe9d0"
+  }
 ]
