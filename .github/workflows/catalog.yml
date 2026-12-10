@@ -24,6 +24,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: python tools/catalog.py validate
+      - run: python tools/segments.py --check
+      - run: python tools/test_segments.py
   audit:
     if: (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main'
     needs: validate
@@ -48,9 +50,12 @@ jobs:
           [[ "$DEEP" != true ]] || args+=(--deep)
           python tools/catalog.py audit "${args[@]}"
           python tools/catalog.py validate
+          python tools/segments.py
+          python tools/segments.py --expand || echo "::warning::Metadata refresh deferred; retaining verified snapshot"
+          python tools/segments.py --check
       - name: Atomically publish the snapshot
         run: |
-          git add alternatives.json blocked.json version.json
+          git add alternatives.json blocked.json version.json segments
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
