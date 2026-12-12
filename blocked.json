@@ -1,22 +1,17 @@
 [
   {
     "source": "mangalib",
-    "checkedAt": "2026-12-11T20:07:21+00:00",
+    "checkedAt": "2026-12-12T18:55:58+00:00",
     "reason": "Проверка из CI: HTTP 403"
   },
   {
     "source": "remanga",
-    "checkedAt": "2026-12-11T20:07:21+00:00",
+    "checkedAt": "2026-12-12T18:55:58+00:00",
     "reason": "Проверка из CI: HTTP 403"
   },
   {
     "source": "readmanga",
-    "checkedAt": "2026-12-11T20:07:22+00:00",
+    "checkedAt": "2026-12-12T18:55:58+00:00",
     "reason": "Проверка из CI: HTTP 404"
-  },
-  {
-    "source": "mangolite",
-    "checkedAt": "2026-12-11T20:07:42+00:00",
-    "reason": "Проверка из CI: сервер недоступен"
   }
 ]
