@@ -1,5 +1,7 @@
 """Publish metadata-only pages. Legacy clients continue to read version.json."""
 import argparse
+import base64
+import unicodedata
 import hashlib
 import json
 import os
@@ -35,6 +37,8 @@ def load():
         raw = (ROOT / (digest + '.json')).read_bytes()
         core.require(len(raw) <= LIMIT and hashlib.sha256(raw).hexdigest() == digest, 'Damaged page')
         entries = json.loads(raw)
+        if 'grams' in page:
+            core.require(page['grams']==search_bitmap(entries),'Incorrect search directory')
         core.require(len(entries) == page['count'], 'Page count mismatch')
         for row in entries:
             core.require(row['id'] not in rows, 'Duplicate identity')
@@ -76,6 +80,25 @@ def import_batch(rows, cursor, known):
     return [last,tied+(offset if last==since else 0)]
 
 
+CYRILLIC=dict(zip("абвгдеёжзийклмнопрстуфхцчшщъыьэюя",
+                  "a b v g d e e zh z i y k l m n o p r s t u f kh ts ch sh shch _ y _ e yu ya".split()))
+
+
+def search_bitmap(records):
+    # A missing bit excludes a page. An accidental hash collision only costs a read.
+    bits=bytearray(128)
+    for row in records:
+        fields=[row['title'],*row.get('names',[]),*row.get('authors',[]),*row.get('tags',[]),row.get('description','')]
+        for field in fields:
+            value=''.join(CYRILLIC.get(ch,ch).replace('_','') for ch in unicodedata.normalize('NFKC',field).lower())
+            words=''.join(ch if ch.isalnum() else ' ' for ch in value).split()
+            for word in words:
+                for a,b in zip(word,word[1:]):
+                    h=(ord(a)*31+ord(b))%1024
+                    bits[h//8]|=1<<(h%8)
+    return base64.b64encode(bits).decode('ascii')
+
+
 def publish(expand):
     core.verify_version()
     ROOT.mkdir(exist_ok=True)
@@ -103,7 +126,7 @@ def publish(expand):
         path=ROOT/(digest+'.json')
         if not path.exists():
             atomic(path,raw)
-        pages.append(dict(sha256=digest,count=len(records)))
+        pages.append(dict(sha256=digest,count=len(records),grams=search_bitmap(records)))
     for bucket in sorted(buckets):
         emit(buckets[bucket])
     if old.get('pages')!=pages or old.get('cursor')!=cursor:
