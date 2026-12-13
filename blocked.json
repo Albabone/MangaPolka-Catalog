@@ -1,17 +1,17 @@
 [
   {
     "source": "mangalib",
-    "checkedAt": "2026-12-12T18:55:58+00:00",
+    "checkedAt": "2026-12-13T18:27:58+00:00",
     "reason": "Проверка из CI: HTTP 403"
   },
   {
     "source": "remanga",
-    "checkedAt": "2026-12-12T18:55:58+00:00",
+    "checkedAt": "2026-12-13T18:27:58+00:00",
     "reason": "Проверка из CI: HTTP 403"
   },
   {
     "source": "readmanga",
-    "checkedAt": "2026-12-12T18:55:58+00:00",
+    "checkedAt": "2026-12-13T18:27:58+00:00",
     "reason": "Проверка из CI: HTTP 404"
   }
 ]
