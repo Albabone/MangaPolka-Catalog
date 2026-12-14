@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "version": 15,
-  "publishedAt": "2026-12-13T18:28:00+00:00",
+  "version": 16,
+  "publishedAt": "2026-12-14T19:26:35+00:00",
   "files": {
     "sources.json": "a6c2a76f2763eb5b6690d3ce7d3b103050543e92f3c7225fd35ff0fcd42a7820",
-    "manga.json": "0a7f56b09cb86b49d4bbe8e2a14b58c0d5cdbb69b1a2dffe527e8bfacfb9a4c5",
+    "manga.json": "b31f22240b949c2bb20d6fb283795ab24246d91094bf60b5724b2a286e2c65c9",
     "alternatives.json": "711d5ba8b66d53aa2b4099f1185f5874beb85a613803be966f6e339cfb30fcd8",
     "blocked.json": "7d0565547e9e777c27c3af800de7642c187dccfe3ce2b8e8e6858574f84a5a25",
     "tags.json": "9b48756500db3c14b8947857bcfbb00e2400fb678cc40c30026a87ef2b15d872"
