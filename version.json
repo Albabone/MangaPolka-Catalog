@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": 33,
-  "publishedAt": "2026-12-30T11:15:46+00:00",
+  "version": 34,
+  "publishedAt": "2026-12-31T11:35:29+00:00",
   "files": {
     "sources.json": "a6c2a76f2763eb5b6690d3ce7d3b103050543e92f3c7225fd35ff0fcd42a7820",
     "manga.json": "b31f22240b949c2bb20d6fb283795ab24246d91094bf60b5724b2a286e2c65c9",
-    "alternatives.json": "6907f1a80cb387a53ed0373e9f3cc61be26b3a59d74d7e97e00c85660668f6ca",
-    "blocked.json": "753b6697ae8244c5ba04456230caf70c7f42662a47310570855658b08174f7b6",
+    "alternatives.json": "906aefb3378c069b08cb55c6c0c9d1f0e43802336941b89aae15d10ca3c5867b",
+    "blocked.json": "92ffb08670c49dd6aa4ba6a38d055bafa9fcffabc9c6bec1464308382e757602",
     "tags.json": "9b48756500db3c14b8947857bcfbb00e2400fb678cc40c30026a87ef2b15d872"
   }
 }
